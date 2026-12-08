@@ -1,0 +1,85 @@
+RFC 7950, Section 14, Technical
+
+Section 14 says:
+
+   leaf-list-stmt      = leaf-list-keyword sep identifier-arg-str optsep
+                         "{" stmtsep
+                             ;; these stmts can appear in any order
+                             [when-stmt]
+                             *if-feature-stmt
+                             type-stmt stmtsep
+                             [units-stmt]
+                             *must-stmt
+                             *default-stmt
+                             [config-stmt]
+                             [min-elements-stmt]
+                             [max-elements-stmt]
+                             [ordered-by-stmt]
+                             [status-stmt]
+                             [description-stmt]
+                             [reference-stmt]
+                          "}" stmtsep
+
+It should say:
+
+   leaf-list-stmt      = leaf-list-keyword sep identifier-arg-str optsep
+                         "{" stmtsep
+                             ;; these stmts can appear in any order
+                             [when-stmt]
+                             *if-feature-stmt
+                             type-stmt
+                             [units-stmt]
+                             *must-stmt
+                             *default-stmt
+                             [config-stmt]
+                             [min-elements-stmt]
+                             [max-elements-stmt]
+                             [ordered-by-stmt]
+                             [status-stmt]
+                             [description-stmt]
+                             [reference-stmt]
+                          "}" stmtsep
+
+Notes:
+
+type-stmt ends with stmtsep, so the second stmtsep after it in leaf-list-stmt makes the grammar ambiguous. Read as leaf-list-stmt,
+
+    leaf-list x {type T; }
+
+has two parse trees:
+
+TREE 1:
+
+leaf-list-stmt @ 0 len 22
+    leaf-list-keyword @ 0 len 9  "leaf-list"
+    sep @ 9 len 1  " "
+    identifier-arg-str @ 10 len 1  "x"
+    optsep @ 11 len 1  " "
+    stmtsep @ 13 len 0
+    type-stmt @ 13 len 7
+        type-keyword @ 13 len 4  "type"
+        sep @ 17 len 1  " "
+        identifier-ref-arg-str @ 18 len 1  "T"
+        optsep @ 19 len 0
+        stmtsep @ 20 len 0
+    stmtsep @ 20 len 1  " "
+    stmtsep @ 22 len 0
+
+TREE 2:
+
+leaf-list-stmt @ 0 len 22
+    leaf-list-keyword @ 0 len 9  "leaf-list"
+    sep @ 9 len 1  " "
+    identifier-arg-str @ 10 len 1  "x"
+    optsep @ 11 len 1  " "
+    stmtsep @ 13 len 0
+    type-stmt @ 13 len 8
+        type-keyword @ 13 len 4  "type"
+        sep @ 17 len 1  " "
+        identifier-ref-arg-str @ 18 len 1  "T"
+        optsep @ 19 len 0
+        stmtsep @ 20 len 1  " "
+    stmtsep @ 21 len 0
+    stmtsep @ 22 len 0
+
+leaf-stmt has no second stmtsep. Without it the same modules are accepted and each has one tree. The same rule is in draft-ietf-netmod-yang2-01.

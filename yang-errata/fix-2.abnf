@@ -1,0 +1,102 @@
+; Trial repair 2, nested-module. It is this experiment's and not the RFC's.
+;
+; The fault. yang-stmt lists the statements allowed in the body of an extension statement.
+; Among them are module-stmt and submodule-stmt, which begin and end with white space of their
+; own. White space before a module inside such a body can be given to the body or to the module.
+;
+; The repair. Inside the body of an extension statement a module and a submodule are written
+; like every other statement: no white space in front and a separator behind. module-stmt and
+; submodule-stmt themselves are not changed.
+
+   nested-module-stmt         = module-keyword sep identifier-arg-str
+                         optsep
+                         "{" stmtsep
+                             module-header-stmts
+                             linkage-stmts
+                             meta-stmts
+                             revision-stmts
+                             body-stmts
+                         "}" stmtsep
+
+   nested-submodule-stmt      = submodule-keyword sep identifier-arg-str
+                         optsep
+                         "{" stmtsep
+                             submodule-header-stmts
+                             linkage-stmts
+                             meta-stmts
+                             revision-stmts
+                             body-stmts
+                         "}" stmtsep
+
+   yang-stmt           = action-stmt /
+                         anydata-stmt /
+                         anyxml-stmt /
+                         argument-stmt /
+                         augment-stmt /
+                         base-stmt /
+                         belongs-to-stmt /
+                         bit-stmt /
+                         case-stmt /
+                         choice-stmt /
+                         config-stmt /
+                         contact-stmt /
+                         container-stmt /
+                         default-stmt /
+                         description-stmt /
+                         deviate-add-stmt /
+                         deviate-delete-stmt /
+                         deviate-not-supported-stmt /
+                         deviate-replace-stmt /
+                         deviation-stmt /
+                         enum-stmt /
+                         error-app-tag-stmt /
+                         error-message-stmt /
+                         extension-stmt /
+                         feature-stmt /
+                         fraction-digits-stmt /
+                         grouping-stmt /
+                         identity-stmt /
+                         if-feature-stmt /
+                         import-stmt /
+                         include-stmt /
+                         input-stmt /
+                         key-stmt /
+                         leaf-list-stmt /
+                         leaf-stmt /
+                         length-stmt /
+                         list-stmt /
+                         mandatory-stmt /
+                         max-elements-stmt /
+                         min-elements-stmt /
+                         modifier-stmt /
+                         nested-module-stmt /
+                         must-stmt /
+                         namespace-stmt /
+                         notification-stmt /
+                         ordered-by-stmt /
+                         organization-stmt /
+                         output-stmt /
+                         path-stmt /
+                         pattern-stmt /
+                         position-stmt /
+                         prefix-stmt /
+                         presence-stmt /
+                         range-stmt /
+                         reference-stmt /
+                         refine-stmt /
+                         require-instance-stmt /
+                         revision-date-stmt /
+                         revision-stmt /
+                         rpc-stmt /
+                         status-stmt /
+                         nested-submodule-stmt /
+                         typedef-stmt /
+                         type-stmt /
+                         unique-stmt /
+                         units-stmt /
+                         uses-augment-stmt /
+                         uses-stmt /
+                         value-stmt /
+                         when-stmt /
+                         yang-version-stmt /
+                         yin-element-stmt

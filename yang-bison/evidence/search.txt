@@ -1,0 +1,23 @@
+Random modules, seed 1. The modules of the published grammar use every rule that the start rule reaches at least 9 times.
+
+published: 20000 random modules, 3363448 characters
+   one tree 4591, two or more 15409, rejected 0
+   ambiguous as stmtsep: m:A; 
+repair-1: 20000 random modules, 3372505 characters
+   one tree 4611, two or more 15389, rejected 0
+   ambiguous as stmtsep: a:_;\t
+   accepts 20000 of the 20000 modules of the published grammar, and the published grammar accepts 20000 of these 20000
+repair-2: 20000 random modules, 3376780 characters
+   one tree 4605, two or more 15395, rejected 0
+   ambiguous as stmtsep: z:A; 
+   accepts 20000 of the 20000 modules of the published grammar, and the published grammar accepts 20000 of these 20000
+repair-3: 20000 random modules, 3374307 characters
+   one tree 19968, two or more 32, rejected 0
+   ambiguous as type-body-stmts: length\t<length-arg-str>;
+   accepts 20000 of the 20000 modules of the published grammar, and the published grammar accepts 20000 of these 20000
+repair-4: 20000 random modules, 3371799 characters
+   one tree 20000, two or more 0, rejected 0
+   accepts 20000 of the 20000 modules of the published grammar, and the published grammar accepts 20000 of these 20000
+repair-5: 20000 random modules, 3373713 characters
+   one tree 20000, two or more 0, rejected 0
+   accepts 20000 of the 20000 modules of the published grammar, and the published grammar accepts 20000 of these 20000

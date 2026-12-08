@@ -1,0 +1,6 @@
+published: 4 conflicts with one ambiguous input, 1003 undecided
+repair-1: 4 conflicts with one ambiguous input, 1003 undecided
+repair-2: 4 conflicts with one ambiguous input, 989 undecided
+repair-3: 0 conflicts with one ambiguous input, 686 undecided
+repair-4: 0 conflicts with one ambiguous input, 685 undecided
+repair-5: 0 conflicts with one ambiguous input, 685 undecided

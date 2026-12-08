@@ -1,0 +1,10 @@
+   numerical-restrictions = range-stmt
+
+   string-restrictions = ;; these stmts can appear in any order
+                         (length-stmt *pattern-stmt) /
+                         1*pattern-stmt
+
+   instance-identifier-specification =
+                         require-instance-stmt
+
+   binary-specification = length-stmt

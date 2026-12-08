@@ -1,0 +1,117 @@
+generated/repair-2.y: warning: shift/reduce conflict on token SP [-Wcounterexamples]
+  Example: prefix COLON identifier unknown_statement_group7 stmtsep_group1_plus • SP
+  Shift derivation
+    stmtsep_group1_plus
+    ↳ 349: stmtsep_group1
+           ↳ 348: unknown_statement
+                  ↳ 17: prefix unknown_statement_group1
+                               ↳ 371: COLON unknown_statement_group2
+                                            ↳ 370: identifier unknown_statement_group3
+                                                              ↳ 369: unknown_statement_group5
+                                                                     ↳ 367: unknown_statement_group6
+                                                                            ↳ 364: unknown_statement_group7 stmtsep
+                                                                                                            ↳ 16: stmtsep_group1_plus
+                                                                                                                  ↳ 350: stmtsep_group1_plus stmtsep_group1
+                                                                                                                                             ↳ 346: wsp
+                                                                                                                                                    ↳ 4: sp
+                                                                                                                                                         ↳ 6: • SP
+  Reduce derivation
+    stmtsep_group1_plus
+    ↳ 350: stmtsep_group1_plus                                                                                                                 stmtsep_group1
+           ↳ 349: stmtsep_group1                                                                                                               ↳ 346: wsp
+                  ↳ 348: unknown_statement                                                                                                            ↳ 4: sp
+                         ↳ 17: prefix unknown_statement_group1                                                                                             ↳ 6: SP
+                                      ↳ 371: COLON unknown_statement_group2
+                                                   ↳ 370: identifier unknown_statement_group3
+                                                                     ↳ 369: unknown_statement_group5
+                                                                            ↳ 367: unknown_statement_group6
+                                                                                   ↳ 364: unknown_statement_group7 stmtsep
+                                                                                                                   ↳ 16: stmtsep_group1_plus •
+generated/repair-2.y: warning: shift/reduce conflict on token HTAB [-Wcounterexamples]
+  Example: prefix COLON identifier unknown_statement_group7 stmtsep_group1_plus • HTAB
+  Shift derivation
+    stmtsep_group1_plus
+    ↳ 349: stmtsep_group1
+           ↳ 348: unknown_statement
+                  ↳ 17: prefix unknown_statement_group1
+                               ↳ 371: COLON unknown_statement_group2
+                                            ↳ 370: identifier unknown_statement_group3
+                                                              ↳ 369: unknown_statement_group5
+                                                                     ↳ 367: unknown_statement_group6
+                                                                            ↳ 364: unknown_statement_group7 stmtsep
+                                                                                                            ↳ 16: stmtsep_group1_plus
+                                                                                                                  ↳ 350: stmtsep_group1_plus stmtsep_group1
+                                                                                                                                             ↳ 346: wsp
+                                                                                                                                                    ↳ 5: htab
+                                                                                                                                                         ↳ 7: • HTAB
+  Reduce derivation
+    stmtsep_group1_plus
+    ↳ 350: stmtsep_group1_plus                                                                                                                 stmtsep_group1
+           ↳ 349: stmtsep_group1                                                                                                               ↳ 346: wsp
+                  ↳ 348: unknown_statement                                                                                                            ↳ 5: htab
+                         ↳ 17: prefix unknown_statement_group1                                                                                             ↳ 7: HTAB
+                                      ↳ 371: COLON unknown_statement_group2
+                                                   ↳ 370: identifier unknown_statement_group3
+                                                                     ↳ 369: unknown_statement_group5
+                                                                            ↳ 367: unknown_statement_group6
+                                                                                   ↳ 364: unknown_statement_group7 stmtsep
+                                                                                                                   ↳ 16: stmtsep_group1_plus •
+generated/repair-2.y: warning: shift/reduce conflict on token CR [-Wcounterexamples]
+  Example: prefix COLON identifier unknown_statement_group7 stmtsep_group1_plus • CR lf
+  Shift derivation
+    stmtsep_group1_plus
+    ↳ 349: stmtsep_group1
+           ↳ 348: unknown_statement
+                  ↳ 17: prefix unknown_statement_group1
+                               ↳ 371: COLON unknown_statement_group2
+                                            ↳ 370: identifier unknown_statement_group3
+                                                              ↳ 369: unknown_statement_group5
+                                                                     ↳ 367: unknown_statement_group6
+                                                                            ↳ 364: unknown_statement_group7 stmtsep
+                                                                                                            ↳ 16: stmtsep_group1_plus
+                                                                                                                  ↳ 350: stmtsep_group1_plus stmtsep_group1
+                                                                                                                                             ↳ 347: line_break
+                                                                                                                                                    ↳ 8: crlf
+                                                                                                                                                         ↳ 10: cr         lf
+                                                                                                                                                               ↳ 11: • CR
+  Reduce derivation
+    stmtsep_group1_plus
+    ↳ 350: stmtsep_group1_plus                                                                                                                 stmtsep_group1
+           ↳ 349: stmtsep_group1                                                                                                               ↳ 347: line_break
+                  ↳ 348: unknown_statement                                                                                                            ↳ 8: crlf
+                         ↳ 17: prefix unknown_statement_group1                                                                                             ↳ 10: cr       lf
+                                      ↳ 371: COLON unknown_statement_group2                                                                                      ↳ 11: CR
+                                                   ↳ 370: identifier unknown_statement_group3
+                                                                     ↳ 369: unknown_statement_group5
+                                                                            ↳ 367: unknown_statement_group6
+                                                                                   ↳ 364: unknown_statement_group7 stmtsep
+                                                                                                                   ↳ 16: stmtsep_group1_plus •
+generated/repair-2.y: warning: shift/reduce conflict on token LF [-Wcounterexamples]
+  Example: prefix COLON identifier unknown_statement_group7 stmtsep_group1_plus • LF
+  Shift derivation
+    stmtsep_group1_plus
+    ↳ 349: stmtsep_group1
+           ↳ 348: unknown_statement
+                  ↳ 17: prefix unknown_statement_group1
+                               ↳ 371: COLON unknown_statement_group2
+                                            ↳ 370: identifier unknown_statement_group3
+                                                              ↳ 369: unknown_statement_group5
+                                                                     ↳ 367: unknown_statement_group6
+                                                                            ↳ 364: unknown_statement_group7 stmtsep
+                                                                                                            ↳ 16: stmtsep_group1_plus
+                                                                                                                  ↳ 350: stmtsep_group1_plus stmtsep_group1
+                                                                                                                                             ↳ 347: line_break
+                                                                                                                                                    ↳ 9: lf
+                                                                                                                                                         ↳ 12: • LF
+  Reduce derivation
+    stmtsep_group1_plus
+    ↳ 350: stmtsep_group1_plus                                                                                                                 stmtsep_group1
+           ↳ 349: stmtsep_group1                                                                                                               ↳ 347: line_break
+                  ↳ 348: unknown_statement                                                                                                            ↳ 9: lf
+                         ↳ 17: prefix unknown_statement_group1                                                                                             ↳ 12: LF
+                                      ↳ 371: COLON unknown_statement_group2
+                                                   ↳ 370: identifier unknown_statement_group3
+                                                                     ↳ 369: unknown_statement_group5
+                                                                            ↳ 367: unknown_statement_group6
+                                                                                   ↳ 364: unknown_statement_group7 stmtsep
+                                                                                                                   ↳ 16: stmtsep_group1_plus •

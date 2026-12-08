@@ -1,0 +1,33 @@
+TREE 1:
+
+leaf-list-stmt @ 0 len 22
+    leaf-list-keyword @ 0 len 9  "leaf-list"
+    sep @ 9 len 1  " "
+    identifier-arg-str @ 10 len 1  "x"
+    optsep @ 11 len 1  " "
+    stmtsep @ 13 len 0
+    type-stmt @ 13 len 7
+        type-keyword @ 13 len 4  "type"
+        sep @ 17 len 1  " "
+        identifier-ref-arg-str @ 18 len 1  "T"
+        optsep @ 19 len 0
+        stmtsep @ 20 len 0
+    stmtsep @ 20 len 1  " "
+    stmtsep @ 22 len 0
+
+TREE 2:
+
+leaf-list-stmt @ 0 len 22
+    leaf-list-keyword @ 0 len 9  "leaf-list"
+    sep @ 9 len 1  " "
+    identifier-arg-str @ 10 len 1  "x"
+    optsep @ 11 len 1  " "
+    stmtsep @ 13 len 0
+    type-stmt @ 13 len 8
+        type-keyword @ 13 len 4  "type"
+        sep @ 17 len 1  " "
+        identifier-ref-arg-str @ 18 len 1  "T"
+        optsep @ 19 len 0
+        stmtsep @ 20 len 1  " "
+    stmtsep @ 21 len 0
+    stmtsep @ 22 len 0

@@ -1,0 +1,57 @@
+TREE 1:
+
+type-stmt @ 0 len 9
+    type-keyword @ 0 len 4  "type"
+    sep @ 4 len 1  " "
+    identifier-ref-arg-str @ 5 len 1  "T"
+    optsep @ 6 len 1  " "
+    stmtsep @ 8 len 0
+    stmtsep @ 9 len 0
+
+TREE 2:
+
+type-stmt @ 0 len 9
+    type-keyword @ 0 len 4  "type"
+    sep @ 4 len 1  " "
+    identifier-ref-arg-str @ 5 len 1  "T"
+    optsep @ 6 len 1  " "
+    stmtsep @ 8 len 0
+    type-body-stmts @ 8 len 0
+        numerical-restrictions @ 8 len 0
+    stmtsep @ 9 len 0
+
+TREE 3:
+
+type-stmt @ 0 len 9
+    type-keyword @ 0 len 4  "type"
+    sep @ 4 len 1  " "
+    identifier-ref-arg-str @ 5 len 1  "T"
+    optsep @ 6 len 1  " "
+    stmtsep @ 8 len 0
+    type-body-stmts @ 8 len 0
+        string-restrictions @ 8 len 0
+    stmtsep @ 9 len 0
+
+TREE 4:
+
+type-stmt @ 0 len 9
+    type-keyword @ 0 len 4  "type"
+    sep @ 4 len 1  " "
+    identifier-ref-arg-str @ 5 len 1  "T"
+    optsep @ 6 len 1  " "
+    stmtsep @ 8 len 0
+    type-body-stmts @ 8 len 0
+        instance-identifier-specification @ 8 len 0
+    stmtsep @ 9 len 0
+
+TREE 5:
+
+type-stmt @ 0 len 9
+    type-keyword @ 0 len 4  "type"
+    sep @ 4 len 1  " "
+    identifier-ref-arg-str @ 5 len 1  "T"
+    optsep @ 6 len 1  " "
+    stmtsep @ 8 len 0
+    type-body-stmts @ 8 len 0
+        binary-specification @ 8 len 0
+    stmtsep @ 9 len 0

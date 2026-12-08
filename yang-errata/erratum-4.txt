@@ -1,0 +1,95 @@
+RFC 7950, Section 14, Technical
+
+Section 14 says:
+
+   numerical-restrictions = [range-stmt]
+
+   string-restrictions = ;; these stmts can appear in any order
+                         [length-stmt]
+                         *pattern-stmt
+
+   instance-identifier-specification =
+                         [require-instance-stmt]
+
+   binary-specification = [length-stmt]
+
+It should say:
+
+   numerical-restrictions = range-stmt
+
+   string-restrictions = ;; these stmts can appear in any order
+                         (length-stmt *pattern-stmt) /
+                         1*pattern-stmt
+
+   instance-identifier-specification =
+                         require-instance-stmt
+
+   binary-specification = length-stmt
+
+Notes:
+
+type-body-stmts is optional in type-stmt, and four of its alternatives match nothing. Read as type-stmt,
+
+    type T {}
+
+has five parse trees:
+
+TREE 1:
+
+type-stmt @ 0 len 9
+    type-keyword @ 0 len 4  "type"
+    sep @ 4 len 1  " "
+    identifier-ref-arg-str @ 5 len 1  "T"
+    optsep @ 6 len 1  " "
+    stmtsep @ 8 len 0
+    stmtsep @ 9 len 0
+
+TREE 2:
+
+type-stmt @ 0 len 9
+    type-keyword @ 0 len 4  "type"
+    sep @ 4 len 1  " "
+    identifier-ref-arg-str @ 5 len 1  "T"
+    optsep @ 6 len 1  " "
+    stmtsep @ 8 len 0
+    type-body-stmts @ 8 len 0
+        numerical-restrictions @ 8 len 0
+    stmtsep @ 9 len 0
+
+TREE 3:
+
+type-stmt @ 0 len 9
+    type-keyword @ 0 len 4  "type"
+    sep @ 4 len 1  " "
+    identifier-ref-arg-str @ 5 len 1  "T"
+    optsep @ 6 len 1  " "
+    stmtsep @ 8 len 0
+    type-body-stmts @ 8 len 0
+        string-restrictions @ 8 len 0
+    stmtsep @ 9 len 0
+
+TREE 4:
+
+type-stmt @ 0 len 9
+    type-keyword @ 0 len 4  "type"
+    sep @ 4 len 1  " "
+    identifier-ref-arg-str @ 5 len 1  "T"
+    optsep @ 6 len 1  " "
+    stmtsep @ 8 len 0
+    type-body-stmts @ 8 len 0
+        instance-identifier-specification @ 8 len 0
+    stmtsep @ 9 len 0
+
+TREE 5:
+
+type-stmt @ 0 len 9
+    type-keyword @ 0 len 4  "type"
+    sep @ 4 len 1  " "
+    identifier-ref-arg-str @ 5 len 1  "T"
+    optsep @ 6 len 1  " "
+    stmtsep @ 8 len 0
+    type-body-stmts @ 8 len 0
+        binary-specification @ 8 len 0
+    stmtsep @ 9 len 0
+
+The correction makes each of the four hold at least one statement, so an empty body is only the absent option. The same modules are accepted and each has one tree. The same rules are in draft-ietf-netmod-yang2-01.

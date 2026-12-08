@@ -1,0 +1,12 @@
+; Trial repair of the URI grammar of RFC 3986 appendix A. It is this experiment's and not the
+; RFC's.
+;
+; The fault. Every IPv4address is also a reg-name, so a host such as 192.0.2.1 has two parse
+; trees. RFC 3986 section 3.2.2 says so itself and settles it in prose: a host that matches
+; IPv4address is an IPv4 address and not a reg-name.
+;
+; The repair. IPv4address accepts nothing that reg-name does not, and is removed from the
+; choice of hosts. That loses what the prose of the RFC keeps, that such a host is an address.
+; The repair is made only to ask whether the grammar has another ambiguity.
+
+   host          = IP-literal / reg-name

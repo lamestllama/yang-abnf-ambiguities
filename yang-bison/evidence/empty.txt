@@ -1,0 +1,16 @@
+published: 2 places
+   type-stmt holds an optional type-body-stmts, which can be empty
+   type-body-stmts holds a choice of numerical-restrictions, string-restrictions, instance-identifier-specification, binary-specification, which can all be empty
+repair-1: 2 places
+   type-stmt holds an optional type-body-stmts, which can be empty
+   type-body-stmts holds a choice of numerical-restrictions, string-restrictions, instance-identifier-specification, binary-specification, which can all be empty
+repair-2: 2 places
+   type-stmt holds an optional type-body-stmts, which can be empty
+   type-body-stmts holds a choice of numerical-restrictions, string-restrictions, instance-identifier-specification, binary-specification, which can all be empty
+repair-3: 2 places
+   type-stmt holds an optional type-body-stmts, which can be empty
+   type-body-stmts holds a choice of numerical-restrictions, string-restrictions, instance-identifier-specification, binary-specification, which can all be empty
+repair-4: 2 places
+   type-stmt holds an optional type-body-stmts, which can be empty
+   type-body-stmts holds a choice of numerical-restrictions, string-restrictions, instance-identifier-specification, which can all be empty
+repair-5: 0 places

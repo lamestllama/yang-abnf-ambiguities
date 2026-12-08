@@ -1,0 +1,25 @@
+; Trial repair 1, leaf-list. It is this experiment's and not the RFC's.
+;
+; The fault. leaf-list-stmt writes `type-stmt stmtsep`, and a type-stmt already ends with a
+; separator. White space or an extension statement after the type of a leaf-list can be given to
+; either separator.
+;
+; The repair. The second separator is removed, which is how leaf-stmt is written.
+
+   leaf-list-stmt      = leaf-list-keyword sep identifier-arg-str optsep
+                         "{" stmtsep
+                             ;; these stmts can appear in any order
+                             [when-stmt]
+                             *if-feature-stmt
+                             type-stmt
+                             [units-stmt]
+                             *must-stmt
+                             *default-stmt
+                             [config-stmt]
+                             [min-elements-stmt]
+                             [max-elements-stmt]
+                             [ordered-by-stmt]
+                             [status-stmt]
+                             [description-stmt]
+                             [reference-stmt]
+                          "}" stmtsep

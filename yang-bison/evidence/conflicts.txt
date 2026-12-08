@@ -1,0 +1,18 @@
+published, lalr: 968 shift/reduce conflicts, 67 reduce/reduce conflicts
+published, ielr: 968 shift/reduce conflicts, 67 reduce/reduce conflicts
+published, canonical-lr: 2420 shift/reduce conflicts, 67 reduce/reduce conflicts
+repair-1, lalr: 968 shift/reduce conflicts, 67 reduce/reduce conflicts
+repair-1, ielr: 968 shift/reduce conflicts, 67 reduce/reduce conflicts
+repair-1, canonical-lr: 2427 shift/reduce conflicts, 67 reduce/reduce conflicts
+repair-2, lalr: 956 shift/reduce conflicts, 1 reduce/reduce conflict
+repair-2, ielr: 956 shift/reduce conflicts, 1 reduce/reduce conflict
+repair-2, canonical-lr: 2415 shift/reduce conflicts, 1 reduce/reduce conflict
+repair-3, lalr: 649 shift/reduce conflicts, 1 reduce/reduce conflict
+repair-3, ielr: 649 shift/reduce conflicts, 1 reduce/reduce conflict
+repair-3, canonical-lr: 2044 shift/reduce conflicts, 1 reduce/reduce conflict
+repair-4, lalr: 649 shift/reduce conflicts
+repair-4, ielr: 649 shift/reduce conflicts
+repair-4, canonical-lr: 2044 shift/reduce conflicts
+repair-5, lalr: 649 shift/reduce conflicts
+repair-5, ielr: 649 shift/reduce conflicts
+repair-5, canonical-lr: 2044 shift/reduce conflicts

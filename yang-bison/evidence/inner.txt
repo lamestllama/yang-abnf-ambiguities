@@ -1,0 +1,259 @@
+Section 14 of RFC 7950 has 290 rules. The stages reach 210 of them from module-stmt, and the grammars here reach the other 80. Random texts, seed 1.
+
+yang-version-arg: the rule yang-version-arg, named by yang-version-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start yang-version-arg > generated/inner/yang-version-arg.y
+   1 rules reached, 2 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 1 of them different: one tree 1, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+uri: the rule uri of RFC 3986, named by uri-str
+   ./rfc_to_bison.py sources/rfc/rfc3986.txt --section A --start uri > generated/inner/uri.y
+   30 rules reached, 259 productions
+   conflicts: LALR 181 shift/reduce conflicts, 423 reduce/reduce conflicts; canonical LR(1) 247 shift/reduce conflicts, 514 reduce/reduce conflicts
+   places where nothing is matched in two ways: 0
+   20000 random texts, 15380 of them different: one tree 13707, two or more 1673, rejected 0
+      ambiguous as authority, host: 9.4.0.1
+      ambiguous as host: 0.0.4.2
+   0 differences between the tree counter and the generated grammar
+uri-repaired: the rule uri of RFC 3986 with repairs/rfc3986/host.abnf, named by uri-str
+   ./rfc_to_bison.py sources/rfc/rfc3986.txt --section A --start uri --replace repairs/rfc3986/host.abnf > generated/inner/uri-repaired.y
+   30 rules reached, 258 productions
+   conflicts: LALR 181 shift/reduce conflicts, 422 reduce/reduce conflicts; canonical LR(1) 214 shift/reduce conflicts, 452 reduce/reduce conflicts
+   places where nothing is matched in two ways: 0
+   20000 random texts, 15290 of them different: one tree 15290, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+   accepts 15380 of the 15380 texts of the published grammar, and the published grammar accepts 15290 of these 15290
+yin-element-arg: the rule yin-element-arg, named by yin-element-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start yin-element-arg > generated/inner/yin-element-arg.y
+   3 rules reached, 9 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 2 of them different: one tree 2, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+if-feature-expr: the rule if-feature-expr, named by if-feature-expr-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start if-feature-expr > generated/inner/if-feature-expr.y
+   21 rules reached, 65 productions
+   conflicts: LALR 9 shift/reduce conflicts; canonical LR(1) 14 shift/reduce conflicts
+   places where nothing is matched in two ways: 0
+   20000 random texts, 18625 of them different: one tree 18625, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+fraction-digits-arg: the rule fraction-digits-arg, named by fraction-digits-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start fraction-digits-arg > generated/inner/fraction-digits-arg.y
+   1 rules reached, 19 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 18 of them different: one tree 18, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+modifier-arg: the rule modifier-arg, named by modifier-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start modifier-arg > generated/inner/modifier-arg.y
+   2 rules reached, 12 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 1 of them different: one tree 1, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+require-instance-arg: the rule require-instance-arg, named by require-instance-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start require-instance-arg > generated/inner/require-instance-arg.y
+   3 rules reached, 9 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 2 of them different: one tree 2, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+position-value-arg: the rule position-value-arg, named by position-value-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start position-value-arg > generated/inner/position-value-arg.y
+   5 rules reached, 11 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 121 of them different: one tree 121, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+status-arg: the rule status-arg, named by status-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start status-arg > generated/inner/status-arg.y
+   4 rules reached, 25 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 3 of them different: one tree 3, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+config-arg: the rule config-arg, named by config-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start config-arg > generated/inner/config-arg.y
+   3 rules reached, 9 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 2 of them different: one tree 2, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+mandatory-arg: the rule mandatory-arg, named by mandatory-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start mandatory-arg > generated/inner/mandatory-arg.y
+   3 rules reached, 9 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 2 of them different: one tree 2, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+ordered-by-arg: the rule ordered-by-arg, named by ordered-by-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start ordered-by-arg > generated/inner/ordered-by-arg.y
+   3 rules reached, 10 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 2 of them different: one tree 2, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+min-value-arg: the rule min-value-arg, named by min-value-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start min-value-arg > generated/inner/min-value-arg.y
+   5 rules reached, 11 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 121 of them different: one tree 121, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+max-value-arg: the rule max-value-arg, named by max-value-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start max-value-arg > generated/inner/max-value-arg.y
+   5 rules reached, 18 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 121 of them different: one tree 121, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+integer-value: the rule integer-value, named by integer-value-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start integer-value > generated/inner/integer-value.y
+   5 rules reached, 12 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 242 of them different: one tree 242, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+key-arg: the rule key-arg, named by key-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start key-arg > generated/inner/key-arg.y
+   14 rules reached, 37 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 12025 of them different: one tree 12025, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+unique-arg: the rule unique-arg, named by unique-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start unique-arg > generated/inner/unique-arg.y
+   16 rules reached, 43 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 15511 of them different: one tree 15511, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+refine-arg: the rule refine-arg, named by refine-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start refine-arg > generated/inner/refine-arg.y
+   8 rules reached, 25 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 11407 of them different: one tree 11407, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+uses-augment-arg: the rule uses-augment-arg, named by uses-augment-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start uses-augment-arg > generated/inner/uses-augment-arg.y
+   8 rules reached, 25 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 11407 of them different: one tree 11407, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+augment-arg: the rule augment-arg, named by augment-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start augment-arg > generated/inner/augment-arg.y
+   7 rules reached, 23 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 11510 of them different: one tree 11510, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+deviation-arg: the rule deviation-arg, named by deviation-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start deviation-arg > generated/inner/deviation-arg.y
+   7 rules reached, 23 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 11510 of them different: one tree 11510, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+not-supported-keyword: the rule not-supported-keyword, named by not-supported-keyword-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start not-supported-keyword > generated/inner/not-supported-keyword.y
+   1 rules reached, 12 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 1 of them different: one tree 1, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+add-keyword: the rule add-keyword, named by add-keyword-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start add-keyword > generated/inner/add-keyword.y
+   1 rules reached, 2 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 1 of them different: one tree 1, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+delete-keyword: the rule delete-keyword, named by delete-keyword-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start delete-keyword > generated/inner/delete-keyword.y
+   1 rules reached, 5 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 1 of them different: one tree 1, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+replace-keyword: the rule replace-keyword, named by replace-keyword-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start replace-keyword > generated/inner/replace-keyword.y
+   1 rules reached, 6 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 1 of them different: one tree 1, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+range-arg: the rule range-arg, named by range-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start range-arg > generated/inner/range-arg.y
+   20 rules reached, 54 productions
+   conflicts: LALR 5 shift/reduce conflicts; canonical LR(1) 5 shift/reduce conflicts
+   places where nothing is matched in two ways: 0
+   20000 random texts, 12861 of them different: one tree 12861, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+length-arg: the rule length-arg, named by length-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start length-arg > generated/inner/length-arg.y
+   17 rules reached, 48 productions
+   conflicts: LALR 4 shift/reduce conflicts; canonical LR(1) 4 shift/reduce conflicts
+   places where nothing is matched in two ways: 0
+   20000 random texts, 10582 of them different: one tree 10582, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+date-arg: the rule date-arg, named by date-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start date-arg > generated/inner/date-arg.y
+   2 rules reached, 8 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 6222 of them different: one tree 6222, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+path-arg: the rule path-arg, named by path-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start path-arg > generated/inner/path-arg.y
+   18 rules reached, 94 productions
+   conflicts: LALR 4 shift/reduce conflicts; canonical LR(1) 4 shift/reduce conflicts
+   places where nothing is matched in two ways: 0
+   20000 random texts, 15058 of them different: one tree 15058, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+prefix-arg: the rule prefix-arg, named by prefix-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start prefix-arg > generated/inner/prefix-arg.y
+   5 rules reached, 16 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 1878 of them different: one tree 1878, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+identifier-arg: the rule identifier-arg, named by identifier-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start identifier-arg > generated/inner/identifier-arg.y
+   4 rules reached, 15 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 1878 of them different: one tree 1878, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+identifier-ref-arg: the rule identifier-ref-arg, named by identifier-ref-arg-str
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start identifier-ref-arg > generated/inner/identifier-ref-arg.y
+   6 rules reached, 19 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 5409 of them different: one tree 5409, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+yang-string: the rule yang-string, named by string
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start yang-string > generated/inner/yang-string.y
+   2 rules reached, 25 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 3516 of them different: one tree 3516, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+schema-nodeid: the rule schema-nodeid, named by no prose rule
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start schema-nodeid > generated/inner/schema-nodeid.y
+   8 rules reached, 26 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 12107 of them different: one tree 12107, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+instance-identifier: the rule instance-identifier, named by no prose rule
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start instance-identifier > generated/inner/instance-identifier.y
+   20 rules reached, 70 productions
+   conflicts: LALR none; canonical LR(1) none
+   places where nothing is matched in two ways: 0
+   20000 random texts, 15625 of them different: one tree 15625, two or more 0, rejected 0
+   0 differences between the tree counter and the generated grammar
+
+36 grammars. A text with two or more trees was found in 1: uri.

@@ -1,0 +1,19 @@
+TREE 1:
+
+stmtsep @ 0 len 8
+    unknown-statement @ 0 len 8
+        prefix @ 0 len 1  "a"
+        identifier @ 2 len 1  "b"
+        optsep @ 3 len 0
+        stmtsep @ 4 len 4
+            unknown-statement @ 4 len 4  "c:d;"
+
+TREE 2:
+
+stmtsep @ 0 len 8
+    unknown-statement @ 0 len 4
+        prefix @ 0 len 1  "a"
+        identifier @ 2 len 1  "b"
+        optsep @ 3 len 0
+        stmtsep @ 4 len 0
+    unknown-statement @ 4 len 4  "c:d;"

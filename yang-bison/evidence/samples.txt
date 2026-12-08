@@ -1,0 +1,31 @@
+Parse trees of each module at each stage: published, repair-1, repair-2, repair-3, repair-4, repair-5
+Each module is the head
+    module <identifier-arg-str>{yang-version <yang-version-arg-str>;namespace <uri-str>;prefix <prefix-arg-str>;
+then the body shown, then a closing brace.
+
+ 1   1   1   1   1   1   a leaf in the usual layout
+                          \n  leaf <identifier-arg-str> {\n    type <identifier-ref-arg-str>;\n  }\n
+ 4   1   1   1   1   1   a leaf-list in the usual layout
+                          \n  leaf-list <identifier-arg-str> {\n    type <identifier-ref-arg-str>;\n  }\n
+ 2   1   1   1   1   1   a leaf-list, one space after its type
+                          leaf-list <identifier-arg-str>{type <identifier-ref-arg-str>; }
+ 2   2   1   1   1   1   a module inside an extension statement, a space before it
+                          a:b{ module <identifier-arg-str>{yang-version <yang-version-arg-str>;namespace <uri-str>;prefix <prefix-arg-str>;}}
+ 1   1   1   1   1   1   one extension statement
+                          a:b;
+ 2   2   2   1   1   1   one extension statement and a space
+                          a:b; 
+ 2   2   2   1   1   1   two extension statements
+                          a:b;c:d;
+ 5   5   5   1   1   1   three extension statements
+                          a:b;c:d;e:f;
+ 7   7   7   1   1   1   two extension statements, a space after each
+                          a:b; c:d; 
+ 2   2   2   2   1   1   a type with a length and no pattern
+                          typedef <identifier-arg-str>{type <identifier-ref-arg-str>{length <length-arg-str>;}}
+ 1   1   1   1   1   1   a type with a length and a pattern
+                          typedef <identifier-arg-str>{type <identifier-ref-arg-str>{length <length-arg-str>;pattern <string>;}}
+ 1   1   1   1   1   1   a type with an empty body
+                          typedef <identifier-arg-str>{type <identifier-ref-arg-str>{}}
+
+72 counts made twice, 0 differences between the tree counter and the generated grammar

@@ -1,0 +1,17 @@
+; Trial repair 5, empty-body. It is this experiment's and not the RFC's.
+;
+; The fault. The body of a type is optional, and three of the restrictions it may be can
+; themselves be empty. So `type T { }` has no body, or has a body that is any one of them. The
+; tree counters do not count this, because they take an optional item to be absent when it is
+; empty. empty.py lists such places.
+;
+; The repair. Each restriction that could be empty holds at least one statement, and the empty
+; body is left to the option in type-stmt.
+
+   numerical-restrictions = range-stmt
+
+   string-restrictions = (length-stmt *pattern-stmt) /
+                         1*pattern-stmt
+
+   instance-identifier-specification =
+                         require-instance-stmt

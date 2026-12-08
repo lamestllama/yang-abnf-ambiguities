@@ -1,0 +1,25 @@
+TREE 1:
+
+type-stmt @ 0 len 18
+    type-keyword @ 0 len 4  "type"
+    sep @ 4 len 1  " "
+    identifier-ref-arg-str @ 5 len 1  "T"
+    optsep @ 6 len 1  " "
+    stmtsep @ 8 len 0
+    type-body-stmts @ 8 len 9
+        string-restrictions @ 8 len 9
+            length-stmt @ 8 len 9  "length 1;"
+    stmtsep @ 18 len 0
+
+TREE 2:
+
+type-stmt @ 0 len 18
+    type-keyword @ 0 len 4  "type"
+    sep @ 4 len 1  " "
+    identifier-ref-arg-str @ 5 len 1  "T"
+    optsep @ 6 len 1  " "
+    stmtsep @ 8 len 0
+    type-body-stmts @ 8 len 9
+        binary-specification @ 8 len 9
+            length-stmt @ 8 len 9  "length 1;"
+    stmtsep @ 18 len 0

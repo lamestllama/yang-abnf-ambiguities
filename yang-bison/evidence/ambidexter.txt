@@ -1,0 +1,20 @@
+published, lr0: 1457 productions, 970 left, possibly ambiguous
+published, slr1: 1457 productions, 970 left, possibly ambiguous
+repair-1, lr0: 1455 productions, 968 left, possibly ambiguous
+repair-1, slr1: 1455 productions, 968 left, possibly ambiguous
+repair-2, lr0: 1470 productions, 980 left, possibly ambiguous
+repair-2, slr1: 1470 productions, 980 left, possibly ambiguous
+repair-3, lr0: 1464 productions, 941 left, possibly ambiguous
+repair-3, slr1: 1464 productions, 941 left, possibly ambiguous
+repair-4, lr0: 1462 productions, 0 left, unambiguous by the test
+repair-4, slr1: 1462 productions, 0 left, unambiguous by the test
+repair-5, lr0: 1462 productions, 0 left, unambiguous by the test
+repair-5, slr1: 1462 productions, 0 left, unambiguous by the test
+the grammar of ABNF, published, lr0: 295 productions, 38 left, possibly ambiguous
+the grammar of ABNF, published, slr1: 295 productions, 38 left, possibly ambiguous
+the grammar of ABNF, published, lalr1: 295 productions, 38 left, possibly ambiguous
+the grammar of ABNF, published, lr1: 295 productions, 38 left, possibly ambiguous
+the grammar of ABNF, corrected, lr0: 297 productions, 0 left, unambiguous by the test
+the grammar of ABNF, corrected, slr1: 297 productions, 0 left, unambiguous by the test
+the grammar of ABNF, corrected, lalr1: 297 productions, 0 left, unambiguous by the test
+the grammar of ABNF, corrected, lr1: 297 productions, 0 left, unambiguous by the test

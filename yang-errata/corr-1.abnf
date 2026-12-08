@@ -1,0 +1,17 @@
+   leaf-list-stmt      = leaf-list-keyword sep identifier-arg-str optsep
+                         "{" stmtsep
+                             ;; these stmts can appear in any order
+                             [when-stmt]
+                             *if-feature-stmt
+                             type-stmt
+                             [units-stmt]
+                             *must-stmt
+                             *default-stmt
+                             [config-stmt]
+                             [min-elements-stmt]
+                             [max-elements-stmt]
+                             [ordered-by-stmt]
+                             [status-stmt]
+                             [description-stmt]
+                             [reference-stmt]
+                          "}" stmtsep

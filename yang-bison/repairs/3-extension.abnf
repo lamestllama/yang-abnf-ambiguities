@@ -1,0 +1,15 @@
+; Trial repair 3, extension. It is this experiment's and not the RFC's. It relies on repair 2.
+;
+; The fault. An extension statement ends with a separator, and a separator may hold extension
+; statements. A second extension statement can stand beside the first or inside the separator
+; that ends the first, and white space after an extension statement can be given to either.
+;
+; The repair. An extension statement no longer ends with a separator of its own, and its body is
+; written like the body of every other statement. A separator is then a plain run of white
+; space and extension statements.
+
+   unknown-statement   = prefix ":" identifier [sep string] optsep
+                         (";" /
+                          "{" stmtsep
+                              *yang-stmt
+                          "}")

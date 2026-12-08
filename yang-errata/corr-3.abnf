@@ -1,0 +1,9 @@
+   type-body-stmts     = numerical-restrictions /
+                         decimal64-specification /
+                         string-restrictions /
+                         enum-specification /
+                         leafref-specification /
+                         identityref-specification /
+                         instance-identifier-specification /
+                         bits-specification /
+                         union-specification

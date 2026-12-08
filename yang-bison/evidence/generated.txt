@@ -1,0 +1,12 @@
+published: 210 rules reached, 72 tokens, 763 helpers, 1429 productions
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start module-stmt > generated/published.y
+repair-1: 210 rules reached, 72 tokens, 762 helpers, 1427 productions
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start module-stmt --replace repairs/1-leaf-list.abnf > generated/repair-1.y
+repair-2: 211 rules reached, 72 tokens, 771 helpers, 1442 productions
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start module-stmt --replace repairs/1-leaf-list.abnf --replace repairs/2-nested-module.abnf > generated/repair-2.y
+repair-3: 211 rules reached, 72 tokens, 768 helpers, 1436 productions
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start module-stmt --replace repairs/1-leaf-list.abnf --replace repairs/2-nested-module.abnf --replace repairs/3-extension.abnf > generated/repair-3.y
+repair-4: 210 rules reached, 72 tokens, 768 helpers, 1434 productions
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start module-stmt --replace repairs/1-leaf-list.abnf --replace repairs/2-nested-module.abnf --replace repairs/3-extension.abnf --replace repairs/4-lone-length.abnf > generated/repair-4.y
+repair-5: 210 rules reached, 72 tokens, 768 helpers, 1434 productions
+   ./rfc_to_bison.py sources/rfc/rfc7950.txt --section 14 --start module-stmt --replace repairs/1-leaf-list.abnf --replace repairs/2-nested-module.abnf --replace repairs/3-extension.abnf --replace repairs/4-lone-length.abnf --replace repairs/5-empty-body.abnf > generated/repair-5.y

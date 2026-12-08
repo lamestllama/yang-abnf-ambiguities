@@ -1,0 +1,38 @@
+add-keyword: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+augment-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+config-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+date-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+delete-keyword: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+deviation-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+fraction-digits-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+identifier-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+identifier-ref-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+if-feature-expr: 0 certain, 4 potential. The analyser says: the grammar might be ambiguous, but I'm not sure...
+instance-identifier: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+integer-value: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+key-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+length-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+mandatory-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+max-value-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+min-value-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+modifier-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+not-supported-keyword: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+ordered-by-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+path-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+position-value-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+prefix-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+range-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+refine-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+replace-keyword: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+require-instance-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+schema-nodeid: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+status-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+unique-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+uri-repaired: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+uri: 1 certain, 0 potential. The analyser says: the grammar is ambiguous!
+   vertical, host[#2] <--> host[#3]
+      0 . 0 . 0 . 0
+uses-augment-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+yang-string: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+yang-version-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!
+yin-element-arg: 0 certain, 0 potential. The analyser says: the grammar is unambiguous!

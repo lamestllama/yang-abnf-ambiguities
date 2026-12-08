@@ -1,0 +1,379 @@
+generated/corrected.y: warning: 16 shift/reduce conflicts [-Wconflicts-sr]
+generated/corrected.y: warning: shift/reduce conflict on token SP [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: • SP c_nl alternation_group1_plus wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: c_wsp_plus                    c_nl elements                                     c_nl
+         ↳ 105: c_wsp                       ↳ 26: alternation                   wsp_plus
+                ↳ 12: wsp                         ↳ 28: alternation_group1_plus
+                      ↳ 14: sp
+                            ↳ 16: • SP
+  Second example: rulename concatenation • SP c_nl
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                                         c_nl
+                  ↳ 26: alternation           wsp_plus
+                        ↳ 29: concatenation • ↳ 74: wsp
+                                                    ↳ 14: sp
+                                                          ↳ 16: SP
+generated/corrected.y: warning: shift/reduce conflict on token HTAB [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: • HTAB c_nl alternation_group1_plus wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: c_wsp_plus                      c_nl elements                                     c_nl
+         ↳ 105: c_wsp                         ↳ 26: alternation                   wsp_plus
+                ↳ 12: wsp                           ↳ 28: alternation_group1_plus
+                      ↳ 15: htab
+                            ↳ 17: • HTAB
+  Second example: rulename concatenation • HTAB c_nl
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                                           c_nl
+                  ↳ 26: alternation           wsp_plus
+                        ↳ 29: concatenation • ↳ 74: wsp
+                                                    ↳ 15: htab
+                                                          ↳ 17: HTAB
+generated/corrected.y: warning: shift/reduce conflict on token SEMI [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: concatenation • SEMI comment_group1_plus crlf wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: concatenation c_nl                                        elements       c_nl
+                       ↳ 18: comment                               ↳ 26: wsp_plus
+                             ↳ 20: • SEMI comment_group1_plus crlf
+  Second example: rulename concatenation • SEMI comment_group1_plus crlf
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                    c_nl
+                  ↳ 27: alternation           ↳ 18: comment
+                        ↳ 29: concatenation •       ↳ 20: SEMI comment_group1_plus crlf
+generated/corrected.y: warning: shift/reduce conflict on token SEMI [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: concatenation • SEMI crlf wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: concatenation c_nl                    elements       c_nl
+                       ↳ 18: comment           ↳ 26: wsp_plus
+                             ↳ 21: • SEMI crlf
+  Second example: rulename concatenation • SEMI crlf
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                    c_nl
+                  ↳ 27: alternation           ↳ 18: comment
+                        ↳ 29: concatenation •       ↳ 21: SEMI crlf
+generated/corrected.y: warning: shift/reduce conflict on token CR [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: concatenation • CR lf wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: concatenation c_nl                      elements       c_nl
+                       ↳ 19: crlf                ↳ 26: wsp_plus
+                             ↳ 23: cr         lf
+                                   ↳ 24: • CR
+  Second example: rulename concatenation • CR lf
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                    c_nl
+                  ↳ 27: alternation           ↳ 19: crlf
+                        ↳ 29: concatenation •       ↳ 23: cr       lf
+                                                          ↳ 24: CR
+generated/corrected.y: warning: shift/reduce conflict on token SP [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: • SP c_nl alternation_group1_plus wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: c_wsp_plus                    c_nl elements                                     c_nl
+         ↳ 105: c_wsp                       ↳ 26: alternation                   wsp_plus
+                ↳ 12: wsp                         ↳ 28: alternation_group1_plus
+                      ↳ 14: sp
+                            ↳ 16: • SP
+  Second example: rulename repetition • SP c_nl
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                                            c_nl
+                  ↳ 26: alternation              wsp_plus
+                        ↳ 29: concatenation      ↳ 74: wsp
+                              ↳ 31: repetition •       ↳ 14: sp
+                                                             ↳ 16: SP
+generated/corrected.y: warning: shift/reduce conflict on token HTAB [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: • HTAB c_nl alternation_group1_plus wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: c_wsp_plus                      c_nl elements                                     c_nl
+         ↳ 105: c_wsp                         ↳ 26: alternation                   wsp_plus
+                ↳ 12: wsp                           ↳ 28: alternation_group1_plus
+                      ↳ 15: htab
+                            ↳ 17: • HTAB
+  Second example: rulename repetition • HTAB c_nl
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                                              c_nl
+                  ↳ 26: alternation              wsp_plus
+                        ↳ 29: concatenation      ↳ 74: wsp
+                              ↳ 31: repetition •       ↳ 15: htab
+                                                             ↳ 17: HTAB
+generated/corrected.y: warning: shift/reduce conflict on token SEMI [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: repetition • SEMI comment_group1_plus crlf wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: repetition c_nl                                        elements       c_nl
+                    ↳ 18: comment                               ↳ 26: wsp_plus
+                          ↳ 20: • SEMI comment_group1_plus crlf
+  Second example: rulename repetition • SEMI comment_group1_plus crlf
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                       c_nl
+                  ↳ 27: alternation              ↳ 18: comment
+                        ↳ 29: concatenation            ↳ 20: SEMI comment_group1_plus crlf
+                              ↳ 31: repetition •
+generated/corrected.y: warning: shift/reduce conflict on token SEMI [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: repetition • SEMI crlf wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: repetition c_nl                    elements       c_nl
+                    ↳ 18: comment           ↳ 26: wsp_plus
+                          ↳ 21: • SEMI crlf
+  Second example: rulename repetition • SEMI crlf
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                       c_nl
+                  ↳ 27: alternation              ↳ 18: comment
+                        ↳ 29: concatenation            ↳ 21: SEMI crlf
+                              ↳ 31: repetition •
+generated/corrected.y: warning: shift/reduce conflict on token CR [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: repetition • CR lf wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: repetition c_nl                      elements       c_nl
+                    ↳ 19: crlf                ↳ 26: wsp_plus
+                          ↳ 23: cr         lf
+                                ↳ 24: • CR
+  Second example: rulename repetition • CR lf
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                       c_nl
+                  ↳ 27: alternation              ↳ 19: crlf
+                        ↳ 29: concatenation            ↳ 23: cr       lf
+                              ↳ 31: repetition •             ↳ 24: CR
+generated/corrected.y: warning: shift/reduce conflict on token SP [-Wcounterexamples]
+time limit exceeded: 6.000000
+  First example: rulename defined_as concatenation alternation_group1_plus • SP SLASH c_wsp_plus concatenation c_nl $end
+  Shift derivation
+    $accept
+    ↳ 0: rulelist                                                                                                                                                              $end
+         ↳ 1: rulelist_group1_plus
+              ↳ 79: rulelist_group1
+                    ↳ 76: rule
+                          ↳ 2: rulename defined_as alternation                                                                                                            c_nl
+                                                   ↳ 28: concatenation alternation_group1_plus
+                                                                       ↳ 154: alternation_group1_plus alternation_group1
+                                                                                                      ↳ 149: c_wsp_plus                    SLASH c_wsp_plus concatenation
+                                                                                                             ↳ 105: c_wsp
+                                                                                                                    ↳ 12: wsp
+                                                                                                                          ↳ 14: sp
+                                                                                                                                ↳ 16: • SP
+  Second example: rulename defined_as concatenation alternation_group1_plus • SP c_nl $end
+  Reduce derivation
+    $accept
+    ↳ 0: rulelist                                                                                                                $end
+         ↳ 1: rulelist_group1_plus
+              ↳ 79: rulelist_group1
+                    ↳ 76: rule
+                          ↳ 2: rulename defined_as elements                                                                 c_nl
+                                                   ↳ 26: alternation                                   wsp_plus
+                                                         ↳ 28: concatenation alternation_group1_plus • ↳ 74: wsp
+                                                                                                             ↳ 14: sp
+                                                                                                                   ↳ 16: SP
+generated/corrected.y: warning: shift/reduce conflict on token HTAB [-Wcounterexamples]
+time limit exceeded: 6.000000
+  First example: rulename defined_as concatenation alternation_group1_plus • HTAB SLASH c_wsp_plus concatenation c_nl $end
+  Shift derivation
+    $accept
+    ↳ 0: rulelist                                                                                                                                                                $end
+         ↳ 1: rulelist_group1_plus
+              ↳ 79: rulelist_group1
+                    ↳ 76: rule
+                          ↳ 2: rulename defined_as alternation                                                                                                              c_nl
+                                                   ↳ 28: concatenation alternation_group1_plus
+                                                                       ↳ 154: alternation_group1_plus alternation_group1
+                                                                                                      ↳ 149: c_wsp_plus                      SLASH c_wsp_plus concatenation
+                                                                                                             ↳ 105: c_wsp
+                                                                                                                    ↳ 12: wsp
+                                                                                                                          ↳ 15: htab
+                                                                                                                                ↳ 17: • HTAB
+  Second example: rulename defined_as concatenation alternation_group1_plus • HTAB c_nl $end
+  Reduce derivation
+    $accept
+    ↳ 0: rulelist                                                                                                                  $end
+         ↳ 1: rulelist_group1_plus
+              ↳ 79: rulelist_group1
+                    ↳ 76: rule
+                          ↳ 2: rulename defined_as elements                                                                   c_nl
+                                                   ↳ 26: alternation                                   wsp_plus
+                                                         ↳ 28: concatenation alternation_group1_plus • ↳ 74: wsp
+                                                                                                             ↳ 15: htab
+                                                                                                                   ↳ 17: HTAB
+generated/corrected.y: warning: shift/reduce conflict on token SEMI [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: alternation_group1_plus • SEMI comment_group1_plus crlf alternation_group1_plus wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: alternation_group1_plus c_nl                                        elements                                     c_nl
+                                 ↳ 18: comment                               ↳ 26: alternation                   wsp_plus
+                                       ↳ 20: • SEMI comment_group1_plus crlf       ↳ 28: alternation_group1_plus
+  Second example: rulename concatenation alternation_group1_plus • SEMI comment_group1_plus crlf
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                                            c_nl
+                  ↳ 27: alternation                                   ↳ 18: comment
+                        ↳ 28: concatenation alternation_group1_plus •       ↳ 20: SEMI comment_group1_plus crlf
+generated/corrected.y: warning: shift/reduce conflict on token SEMI [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: alternation_group1_plus • SEMI crlf alternation_group1_plus wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: alternation_group1_plus c_nl                    elements                                     c_nl
+                                 ↳ 18: comment           ↳ 26: alternation                   wsp_plus
+                                       ↳ 21: • SEMI crlf       ↳ 28: alternation_group1_plus
+  Second example: rulename concatenation alternation_group1_plus • SEMI crlf
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                                            c_nl
+                  ↳ 27: alternation                                   ↳ 18: comment
+                        ↳ 28: concatenation alternation_group1_plus •       ↳ 21: SEMI crlf
+generated/corrected.y: warning: shift/reduce conflict on token CR [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: alternation_group1_plus • CR lf alternation_group1_plus wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: alternation_group1_plus c_nl                      elements                                     c_nl
+                                 ↳ 19: crlf                ↳ 26: alternation                   wsp_plus
+                                       ↳ 23: cr         lf       ↳ 28: alternation_group1_plus
+                                             ↳ 24: • CR
+  Second example: rulename concatenation alternation_group1_plus • CR lf
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                                            c_nl
+                  ↳ 27: alternation                                   ↳ 19: crlf
+                        ↳ 28: concatenation alternation_group1_plus •       ↳ 23: cr       lf
+                                                                                  ↳ 24: CR
+generated/corrected.y: warning: shift/reduce conflict on token SP [-Wcounterexamples]
+time limit exceeded: 6.000000
+  First example: rulename defined_as repetition concatenation_group1_plus • SP repetition wsp_plus c_nl $end
+  Shift derivation
+    $accept
+    ↳ 0: rulelist                                                                                                                                                        $end
+         ↳ 1: rulelist_group1_plus
+              ↳ 79: rulelist_group1
+                    ↳ 76: rule
+                          ↳ 2: rulename defined_as elements                                                                                                         c_nl
+                                                   ↳ 26: concatenation                                                                                     wsp_plus
+                                                         ↳ 30: repetition concatenation_group1_plus
+                                                                          ↳ 157: concatenation_group1_plus concatenation_group1
+                                                                                                           ↳ 155: c_wsp_plus                    repetition
+                                                                                                                  ↳ 105: c_wsp
+                                                                                                                         ↳ 12: wsp
+                                                                                                                               ↳ 14: sp
+                                                                                                                                     ↳ 16: • SP
+  Second example: rulename defined_as repetition concatenation_group1_plus • SP SLASH c_wsp_plus concatenation wsp_plus c_nl $end
+  Reduce derivation
+    $accept
+    ↳ 0: rulelist                                                                                                                                                                                  $end
+         ↳ 1: rulelist_group1_plus
+              ↳ 79: rulelist_group1
+                    ↳ 76: rule
+                          ↳ 2: rulename defined_as elements                                                                                                                                   c_nl
+                                                   ↳ 26: alternation                                                                                                                 wsp_plus
+                                                         ↳ 28: concatenation                                alternation_group1_plus
+                                                               ↳ 30: repetition concatenation_group1_plus • ↳ 153: alternation_group1
+                                                                                                                   ↳ 149: c_wsp_plus                  SLASH c_wsp_plus concatenation
+                                                                                                                          ↳ 105: c_wsp
+                                                                                                                                 ↳ 12: wsp
+                                                                                                                                       ↳ 14: sp
+                                                                                                                                             ↳ 16: SP
+generated/corrected.y: warning: shift/reduce conflict on token HTAB [-Wcounterexamples]
+time limit exceeded: 6.000000
+  First example: rulename defined_as repetition concatenation_group1_plus • HTAB repetition wsp_plus c_nl $end
+  Shift derivation
+    $accept
+    ↳ 0: rulelist                                                                                                                                                          $end
+         ↳ 1: rulelist_group1_plus
+              ↳ 79: rulelist_group1
+                    ↳ 76: rule
+                          ↳ 2: rulename defined_as elements                                                                                                           c_nl
+                                                   ↳ 26: concatenation                                                                                       wsp_plus
+                                                         ↳ 30: repetition concatenation_group1_plus
+                                                                          ↳ 157: concatenation_group1_plus concatenation_group1
+                                                                                                           ↳ 155: c_wsp_plus                      repetition
+                                                                                                                  ↳ 105: c_wsp
+                                                                                                                         ↳ 12: wsp
+                                                                                                                               ↳ 15: htab
+                                                                                                                                     ↳ 17: • HTAB
+  Second example: rulename defined_as repetition concatenation_group1_plus • HTAB SLASH c_wsp_plus concatenation wsp_plus c_nl $end
+  Reduce derivation
+    $accept
+    ↳ 0: rulelist                                                                                                                                                                                    $end
+         ↳ 1: rulelist_group1_plus
+              ↳ 79: rulelist_group1
+                    ↳ 76: rule
+                          ↳ 2: rulename defined_as elements                                                                                                                                     c_nl
+                                                   ↳ 26: alternation                                                                                                                   wsp_plus
+                                                         ↳ 28: concatenation                                alternation_group1_plus
+                                                               ↳ 30: repetition concatenation_group1_plus • ↳ 153: alternation_group1
+                                                                                                                   ↳ 149: c_wsp_plus                    SLASH c_wsp_plus concatenation
+                                                                                                                          ↳ 105: c_wsp
+                                                                                                                                 ↳ 12: wsp
+                                                                                                                                       ↳ 15: htab
+                                                                                                                                             ↳ 17: HTAB
+generated/corrected.y: warning: shift/reduce conflict on token SEMI [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: concatenation_group1_plus • SEMI comment_group1_plus crlf alternation_group1_plus wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: concatenation_group1_plus c_nl                                        elements                                     c_nl
+                                   ↳ 18: comment                               ↳ 26: alternation                   wsp_plus
+                                         ↳ 20: • SEMI comment_group1_plus crlf       ↳ 28: alternation_group1_plus
+  Second example: rulename repetition concatenation_group1_plus • SEMI comment_group1_plus crlf
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                                                 c_nl
+                  ↳ 27: alternation                                        ↳ 18: comment
+                        ↳ 29: concatenation                                      ↳ 20: SEMI comment_group1_plus crlf
+                              ↳ 30: repetition concatenation_group1_plus •
+generated/corrected.y: warning: shift/reduce conflict on token SEMI [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: concatenation_group1_plus • SEMI crlf alternation_group1_plus wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: concatenation_group1_plus c_nl                    elements                                     c_nl
+                                   ↳ 18: comment           ↳ 26: alternation                   wsp_plus
+                                         ↳ 21: • SEMI crlf       ↳ 28: alternation_group1_plus
+  Second example: rulename repetition concatenation_group1_plus • SEMI crlf
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                                                 c_nl
+                  ↳ 27: alternation                                        ↳ 18: comment
+                        ↳ 29: concatenation                                      ↳ 21: SEMI crlf
+                              ↳ 30: repetition concatenation_group1_plus •
+generated/corrected.y: warning: shift/reduce conflict on token CR [-Wcounterexamples]
+Productions leading up to the conflict state found.  Still finding a possible unifying counterexample...time limit exceeded: 6.000000
+  First example: concatenation_group1_plus • CR lf alternation_group1_plus wsp_plus c_nl
+  Shift derivation
+    rule
+    ↳ 2: concatenation_group1_plus c_nl                      elements                                     c_nl
+                                   ↳ 19: crlf                ↳ 26: alternation                   wsp_plus
+                                         ↳ 23: cr         lf       ↳ 28: alternation_group1_plus
+                                               ↳ 24: • CR
+  Second example: rulename repetition concatenation_group1_plus • CR lf
+  Reduce derivation
+    rule
+    ↳ 2: rulename elements                                                 c_nl
+                  ↳ 27: alternation                                        ↳ 19: crlf
+                        ↳ 29: concatenation                                      ↳ 23: cr       lf
+                              ↳ 30: repetition concatenation_group1_plus •             ↳ 24: CR

@@ -1,0 +1,44 @@
+published: 5 certain, 290 potential. The analyser says: the grammar is ambiguous!
+   vertical, type_body_stmts[#3] <--> type_body_stmts[#10]
+      l e n g t h HTAB <length-arg-str> ;
+   vertical, unknown_statement_group10[#1] <--> unknown_statement_group10[#2]
+      [x41to5A] : [x41to5A] ; HTAB
+   vertical, unknown_statement_group10_plus[#1] <--> unknown_statement_group10_plus[#2]
+      [x41to5A] : [x41to5A] ; [x41to5A] : [x41to5A] ;
+   horizontal, unknown_statement_group10[#1]: unknown_statement_group11 <--> optsep
+      [x41to5A] : [x41to5A] ; HTAB HTAB
+   horizontal, unknown_statement_group10_plus[#2]: unknown_statement_group10_plus <--> unknown_statement_group10
+      [x41to5A] : [x41to5A] ; [x41to5A] : [x41to5A] ; [x41to5A] : [x41to5A] ;
+repair-1: 5 certain, 289 potential. The analyser says: the grammar is ambiguous!
+   vertical, type_body_stmts[#3] <--> type_body_stmts[#10]
+      l e n g t h HTAB <length-arg-str> ;
+   vertical, unknown_statement_group10[#1] <--> unknown_statement_group10[#2]
+      [x41to5A] : [x41to5A] ; HTAB
+   vertical, unknown_statement_group10_plus[#1] <--> unknown_statement_group10_plus[#2]
+      [x41to5A] : [x41to5A] ; [x41to5A] : [x41to5A] ;
+   horizontal, unknown_statement_group10[#1]: unknown_statement_group11 <--> optsep
+      [x41to5A] : [x41to5A] ; HTAB HTAB
+   horizontal, unknown_statement_group10_plus[#2]: unknown_statement_group10_plus <--> unknown_statement_group10
+      [x41to5A] : [x41to5A] ; [x41to5A] : [x41to5A] ; [x41to5A] : [x41to5A] ;
+repair-2: 5 certain, 293 potential. The analyser says: the grammar is ambiguous!
+   vertical, type_body_stmts[#3] <--> type_body_stmts[#10]
+      l e n g t h HTAB <length-arg-str> ;
+   vertical, unknown_statement_group10[#1] <--> unknown_statement_group10[#2]
+      [x41to5A] : [x41to5A] ; HTAB
+   vertical, unknown_statement_group10_plus[#1] <--> unknown_statement_group10_plus[#2]
+      [x41to5A] : [x41to5A] ; [x41to5A] : [x41to5A] ;
+   horizontal, unknown_statement_group10[#1]: unknown_statement_group11 <--> optsep
+      [x41to5A] : [x41to5A] ; HTAB HTAB
+   horizontal, unknown_statement_group10_plus[#2]: unknown_statement_group10_plus <--> unknown_statement_group10
+      [x41to5A] : [x41to5A] ; [x41to5A] : [x41to5A] ; [x41to5A] : [x41to5A] ;
+repair-3: 1 certain, 294 potential. The analyser says: the grammar is ambiguous!
+   vertical, type_body_stmts[#3] <--> type_body_stmts[#10]
+      l e n g t h HTAB <length-arg-str> ;
+repair-4: 0 certain, 294 potential. The analyser says: the grammar might be ambiguous, but I'm not sure...
+repair-5: 0 certain, 294 potential. The analyser says: the grammar might be ambiguous, but I'm not sure...
+the grammar of ABNF, published: 2 certain, 8 potential. The analyser says: the grammar is ambiguous!
+   vertical, rulelist_group1_plus[#1] <--> rulelist_group1_plus[#2]
+      CR LF HTAB CR LF
+   horizontal, rulelist_group1_plus[#2]: rulelist_group1_plus <--> rulelist_group1
+      CR LF CR LF HTAB CR LF
+the grammar of ABNF, corrected: 0 certain, 8 potential. The analyser says: the grammar might be ambiguous, but I'm not sure...

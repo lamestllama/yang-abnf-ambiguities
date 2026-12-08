@@ -1,0 +1,5 @@
+Random modules, seed 1. The modules of the published grammar use every rule that the start rule reaches at least 138 times.
+
+repair-5: 200000 random modules, 33629545 characters
+   one tree 200000, two or more 0, rejected 0
+   accepts 200000 of the 200000 modules of the published grammar, and the published grammar accepts 200000 of these 200000

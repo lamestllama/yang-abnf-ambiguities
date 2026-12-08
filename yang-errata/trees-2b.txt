@@ -1,0 +1,47 @@
+TREE 1:
+
+unknown-statement @ 0 len 58
+    prefix @ 0 len 1  "a"
+    identifier @ 2 len 1  "b"
+    optsep @ 3 len 0
+    optsep @ 4 len 0
+    yang-stmt @ 4 len 53
+        module-stmt @ 4 len 53
+            optsep @ 4 len 1  " "
+            module-keyword @ 5 len 6  "module"
+            sep @ 11 len 1  " "
+            identifier-arg-str @ 12 len 1  "m"
+            optsep @ 13 len 0
+            stmtsep @ 14 len 0
+            module-header-stmts @ 14 len 42  "yang-version 1.1;namespace urn:m;prefix m;"
+            linkage-stmts @ 56 len 0
+            meta-stmts @ 56 len 0
+            revision-stmts @ 56 len 0
+            body-stmts @ 56 len 0
+            optsep @ 57 len 0
+    optsep @ 57 len 0
+    stmtsep @ 58 len 0
+
+TREE 2:
+
+unknown-statement @ 0 len 58
+    prefix @ 0 len 1  "a"
+    identifier @ 2 len 1  "b"
+    optsep @ 3 len 0
+    optsep @ 4 len 1  " "
+    yang-stmt @ 5 len 52
+        module-stmt @ 5 len 52
+            optsep @ 5 len 0
+            module-keyword @ 5 len 6  "module"
+            sep @ 11 len 1  " "
+            identifier-arg-str @ 12 len 1  "m"
+            optsep @ 13 len 0
+            stmtsep @ 14 len 0
+            module-header-stmts @ 14 len 42  "yang-version 1.1;namespace urn:m;prefix m;"
+            linkage-stmts @ 56 len 0
+            meta-stmts @ 56 len 0
+            revision-stmts @ 56 len 0
+            body-stmts @ 56 len 0
+            optsep @ 57 len 0
+    optsep @ 57 len 0
+    stmtsep @ 58 len 0

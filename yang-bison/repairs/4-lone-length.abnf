@@ -1,0 +1,17 @@
+; Trial repair 4, lone-length. It is this experiment's and not the RFC's.
+;
+; The fault. A type body that holds a length and no pattern is a string-restrictions and also a
+; binary-specification.
+;
+; The repair. binary-specification accepts nothing that string-restrictions does not, and is
+; removed from the choice of type bodies.
+
+   type-body-stmts     = numerical-restrictions /
+                         decimal64-specification /
+                         string-restrictions /
+                         enum-specification /
+                         leafref-specification /
+                         identityref-specification /
+                         instance-identifier-specification /
+                         bits-specification /
+                         union-specification

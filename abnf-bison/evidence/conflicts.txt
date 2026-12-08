@@ -1,0 +1,30 @@
+== published, lalr
+generated/published.y: warning: 24 shift/reduce conflicts [-Wconflicts-sr]
+generated/published.y:68.5-26: warning: rule useless in parser due to conflicts [-Wother]
+   68 |     alternation c_wsp_plus
+      |     ^~~~~~~~~~~~~~~~~~~~~~
+generated/published.y:69.5-15: warning: rule useless in parser due to conflicts [-Wother]
+   69 |   | alternation
+      |     ^~~~~~~~~~~
+== published, ielr
+generated/published.y: warning: 24 shift/reduce conflicts [-Wconflicts-sr]
+generated/published.y:68.5-26: warning: rule useless in parser due to conflicts [-Wother]
+   68 |     alternation c_wsp_plus
+      |     ^~~~~~~~~~~~~~~~~~~~~~
+generated/published.y:69.5-15: warning: rule useless in parser due to conflicts [-Wother]
+   69 |   | alternation
+      |     ^~~~~~~~~~~
+== published, canonical-lr
+generated/published.y: warning: 56 shift/reduce conflicts [-Wconflicts-sr]
+generated/published.y:68.5-26: warning: rule useless in parser due to conflicts [-Wother]
+   68 |     alternation c_wsp_plus
+      |     ^~~~~~~~~~~~~~~~~~~~~~
+generated/published.y:69.5-15: warning: rule useless in parser due to conflicts [-Wother]
+   69 |   | alternation
+      |     ^~~~~~~~~~~
+== corrected, lalr
+generated/corrected.y: warning: 16 shift/reduce conflicts [-Wconflicts-sr]
+== corrected, ielr
+generated/corrected.y: warning: 16 shift/reduce conflicts [-Wconflicts-sr]
+== corrected, canonical-lr
+generated/corrected.y: warning: 48 shift/reduce conflicts [-Wconflicts-sr]

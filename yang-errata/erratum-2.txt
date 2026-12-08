@@ -1,0 +1,137 @@
+RFC 7950, Section 14, Technical
+
+Section 14 says:
+
+   unknown-statement   = prefix ":" identifier [sep string] optsep
+                         (";" /
+                          "{" optsep
+                              *((yang-stmt / unknown-statement) optsep)
+                           "}") stmtsep
+
+   yang-stmt           = action-stmt /
+                         ...
+                         module-stmt /
+                         ...
+                         submodule-stmt /
+                         ...
+
+It should say:
+
+   unknown-statement   = prefix ":" identifier [sep string] optsep
+                         (";" /
+                          "{" stmtsep
+                              *yang-stmt
+                          "}")
+
+   nested-module-stmt  = module-keyword sep identifier-arg-str
+                         optsep
+                         "{" stmtsep
+                             module-header-stmts
+                             linkage-stmts
+                             meta-stmts
+                             revision-stmts
+                             body-stmts
+                         "}" stmtsep
+
+   nested-submodule-stmt = submodule-keyword sep identifier-arg-str
+                         optsep
+                         "{" stmtsep
+                             submodule-header-stmts
+                             linkage-stmts
+                             meta-stmts
+                             revision-stmts
+                             body-stmts
+                         "}" stmtsep
+
+   yang-stmt           = action-stmt /
+                         ...
+                         nested-module-stmt /
+                         ...
+                         nested-submodule-stmt /
+                         ...
+
+Notes:
+
+The body of an extension statement is ambiguous in two ways.
+
+unknown-statement ends with stmtsep, and stmtsep holds unknown-statement. Read as stmtsep,
+
+    a:b;c:d;
+
+has two parse trees:
+
+TREE 1:
+
+stmtsep @ 0 len 8
+    unknown-statement @ 0 len 8
+        prefix @ 0 len 1  "a"
+        identifier @ 2 len 1  "b"
+        optsep @ 3 len 0
+        stmtsep @ 4 len 4
+            unknown-statement @ 4 len 4  "c:d;"
+
+TREE 2:
+
+stmtsep @ 0 len 8
+    unknown-statement @ 0 len 4
+        prefix @ 0 len 1  "a"
+        identifier @ 2 len 1  "b"
+        optsep @ 3 len 0
+        stmtsep @ 4 len 0
+    unknown-statement @ 4 len 4  "c:d;"
+
+module-stmt, one of the alternatives of yang-stmt, begins with its own optsep. Read as unknown-statement,
+
+    a:b{ module m{yang-version 1.1;namespace urn:m;prefix m;}}
+
+has two parse trees:
+
+TREE 1:
+
+unknown-statement @ 0 len 58
+    prefix @ 0 len 1  "a"
+    identifier @ 2 len 1  "b"
+    optsep @ 3 len 0
+    optsep @ 4 len 0
+    yang-stmt @ 4 len 53
+        module-stmt @ 4 len 53
+            optsep @ 4 len 1  " "
+            module-keyword @ 5 len 6  "module"
+            sep @ 11 len 1  " "
+            identifier-arg-str @ 12 len 1  "m"
+            optsep @ 13 len 0
+            stmtsep @ 14 len 0
+            module-header-stmts @ 14 len 42  "yang-version 1.1;namespace urn:m;prefix m;"
+            linkage-stmts @ 56 len 0
+            meta-stmts @ 56 len 0
+            revision-stmts @ 56 len 0
+            body-stmts @ 56 len 0
+            optsep @ 57 len 0
+    optsep @ 57 len 0
+    stmtsep @ 58 len 0
+
+TREE 2:
+
+unknown-statement @ 0 len 58
+    prefix @ 0 len 1  "a"
+    identifier @ 2 len 1  "b"
+    optsep @ 3 len 0
+    optsep @ 4 len 1  " "
+    yang-stmt @ 5 len 52
+        module-stmt @ 5 len 52
+            optsep @ 5 len 0
+            module-keyword @ 5 len 6  "module"
+            sep @ 11 len 1  " "
+            identifier-arg-str @ 12 len 1  "m"
+            optsep @ 13 len 0
+            stmtsep @ 14 len 0
+            module-header-stmts @ 14 len 42  "yang-version 1.1;namespace urn:m;prefix m;"
+            linkage-stmts @ 56 len 0
+            meta-stmts @ 56 len 0
+            revision-stmts @ 56 len 0
+            body-stmts @ 56 len 0
+            optsep @ 57 len 0
+    optsep @ 57 len 0
+    stmtsep @ 58 len 0
+
+The correction writes the body of an extension statement like the body of any other statement, and a module inside it like any other statement. The change to unknown-statement relies on the two new rules. The same modules are accepted and each input has one tree. If a module inside an extension statement is not intended, removing module-stmt and submodule-stmt from yang-stmt can replace the two new rules. The same rules are in draft-ietf-netmod-yang2-01.
